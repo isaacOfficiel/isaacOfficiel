@@ -26,8 +26,8 @@ Python · Django · SQL · Git · HTML/CSS
 
 ## 📫 Me contacter
 
-- Email : ton.email@exemple.com
-- LinkedIn : [mon profil](https://www.linkedin.com/in/ton-profil)
+- Email : isaacepulo481@gmail.com
+- LinkedIn : www.linkedin.com/in/isaac-epulo-00857a391
 
 
 
