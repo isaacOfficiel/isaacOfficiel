@@ -15,6 +15,24 @@ Je construis progressivement mes compétences en **Python** et **Django** en dé
 
 ---
 
+
+## 📚 Mes projets
+
+- [Site de livres (Django)](https://github.com/isaacOfficiel/NOM-DU-DEPOT) : bibliothèque en ligne avec inscription, liste des livres et images de couverture
+
+## 🛠️ Compétences
+
+Python · Django · SQL · Git · HTML/CSS
+
+## 📫 Me contacter
+
+- Email : ton.email@exemple.com
+- LinkedIn : [mon profil](https://www.linkedin.com/in/ton-profil)
+
+
+
+
+
 ### 🛠️ Langages et Outils :
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
