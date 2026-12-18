@@ -13,17 +13,6 @@ Je construis progressivement mes compétences en **Python** et **Django** en dé
 
 Python · Django · SQL · Git · HTML/CSS
 
-## 📫 Me contacter
-
-- Courriel : isaacepulo481@gmail.com
-- LinkedIn : www.linkedin.com/in/isaac-epulo-00857a391
-
-## 🛠️ Langages et Outils :
-
-(les badges)
-
-
-
 
 
 ### 🛠️ Langages et Outils :
