@@ -6,14 +6,8 @@ Je construis progressivement mes compétences en **Python** et **Django** en dé
 
 ---
 
-### 🚀 Ce que je fais en ce moment :
 
-* 🔧 Développement de projets avec **Django**
-* 🗄️ Apprentissage des **bases de données (SQL, ORM Django)**
-* 🌐 Intégration d'**API**
-* 📈 Amélioration de ma logique de programmation
 
----
 
 ## 🛠️ Compétences
 
