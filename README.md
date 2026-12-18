@@ -1,6 +1,6 @@
 # 👋 Salut, c'est Isaac !
 
-### 🐍 Développeur Python en formation|  développeur Web (Django)
+### 🐍 Développeur Python | développeur Web (Django)
 
 Je construis progressivement mes compétences en **Python** et **Django** en développant des projets concrets pour maîtriser le backend et la logique des applications web.
 
