@@ -15,19 +15,18 @@ Je construis progressivement mes compétences en **Python** et **Django** en dé
 
 ---
 
-
-## 📚 Mes projets
-
-- [Site de livres (Django)](https://github.com/isaacOfficiel/NOM-DU-DEPOT) : bibliothèque en ligne avec inscription, liste des livres et images de couverture
-
 ## 🛠️ Compétences
 
 Python · Django · SQL · Git · HTML/CSS
 
 ## 📫 Me contacter
 
-- Email : isaacepulo481@gmail.com
+- Courriel : isaacepulo481@gmail.com
 - LinkedIn : www.linkedin.com/in/isaac-epulo-00857a391
+
+## 🛠️ Langages et Outils :
+
+(les badges)
 
 
 
